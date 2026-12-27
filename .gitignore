@@ -1,0 +1,23 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.cache
+.env
+*.mp4
+!demo.mp4
+models/yolov8s.pt
+models/yolov8n.pt
+
+# Datasets, sorties et archives (non publies)
+/tests/
+/train/
+/val/
+/test/
+/enrichi/
+/leger/
+/runs/
+/datasets/
+/a_trier/
+/vitesse_*/
+*.zip
