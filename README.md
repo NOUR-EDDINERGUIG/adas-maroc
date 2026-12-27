@@ -104,14 +104,7 @@ adas-maroc/
 
 Les scripts se lancent **depuis la racine** du projet : `python training/evaluer_vitesse_mrsc.py`.
 
-## Données et modèles
 
-- **Modèles inclus** : dans `models/`. Le mode *Précis* utilise `yolov8s.pt`, téléchargé automatiquement par Ultralytics au premier lancement.
-- **Jeu de données d'entraînement** (panneaux marocains) : [afyfbadreddine77/moroccan-traffic-signs](https://huggingface.co/datasets/afyfbadreddine77/moroccan-traffic-signs) sur Hugging Face.
-- **Jeu d'évaluation** : MRSC-V v2.2 — (lien à ajouter). À placer dans `tests/mrsc_v/` pour relancer les évaluations.
-- **Vidéos complètes** (trop lourdes pour GitHub) : (lien à ajouter).
-
-Merci aux auteurs de ces jeux de données ; leurs conditions d'utilisation s'appliquent.
 
 ## Limites et pistes d'amélioration
 
